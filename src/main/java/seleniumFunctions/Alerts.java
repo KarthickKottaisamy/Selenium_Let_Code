@@ -4,7 +4,8 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.NoAlertPresentException;
 import org.openqa.selenium.WebElement;
 
-public class Alerts {
+public class
+Alerts {
 
 	public static void main(String[] args) {
 		// Launch the Browser
